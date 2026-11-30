@@ -372,11 +372,11 @@
                              "notes":  [
                                            {
                                                "kind":  "official",
-                                               "text":  "Version 1.0.8 introduced an optional blackout prevention setting in No Rush. Its eligibility for this Steam achievement is not confirmed; do not rely on it for a no-blackout challenge.",
+                                               "text":  "Version 1.0.8 introduced an optional blackout prevention setting in No Rush. In version 1.0.11, the oxygen alarm stops at zero while that option is active. Its eligibility for this Steam achievement is not confirmed; do not rely on it for a no-blackout challenge.",
                                                "sourceUrls":  [
                                                                     { "label":  "Official Steam announcements", "url":  "https://steamcommunity.com/app/5527800/allnews/" }
                                                                 ],
-                                               "verifiedDate":  "2026-11-28"
+                                               "verifiedDate":  "2026-11-30"
                                            },
                                            {
                                                "kind":  "community",
@@ -426,11 +426,11 @@
                              "notes":  [
                                            {
                                                "kind":  "official",
-                                               "text":  "The workshop offers Lance and Slicer after buying Orbital Strike or Collapsar, according to the 1.0.2 notes. A later update allows these tools to remain available after resale. Whether all tools must be owned simultaneously is not officially confirmed.",
+                                               "text":  "The workshop offers Lance and Slicer after buying Orbital Strike or Collapsar, according to the 1.0.2 notes. A later update allows these tools to remain available after resale, and version 1.0.11 lets crew bots operate them. Whether all tools must be owned simultaneously is not officially confirmed.",
                                                "sourceUrls":  [
                                                                     { "label":  "Official Steam announcements", "url":  "https://steamcommunity.com/app/5527800/allnews/" }
                                                                 ],
-                                               "verifiedDate":  "2026-11-28"
+                                               "verifiedDate":  "2026-11-30"
                                            },
                                            {
                                                "kind":  "community",
@@ -570,6 +570,14 @@
                                                                     { "label":  "Community guide reference", "url":  "https://www.whisperofthehouse.com/no-asteroids/achievements" }
                                                                 ],
                                                "verifiedDate":  "2026-11-28"
+                                           },
+                                           {
+                                               "kind":  "official",
+                                               "text":  "As of version 1.0.11, New Game+ is available after an asteroid impact. This does not by itself establish new achievement unlock requirements.",
+                                               "sourceUrls":  [
+                                                                    { "label":  "Official Steam announcements", "url":  "https://steamcommunity.com/app/5527800/allnews/" }
+                                                                ],
+                                               "verifiedDate":  "2026-11-30"
                                            }
                                        ],
                              "sourceUrl":  "https://steamcommunity.com/achievements/5527800",
@@ -727,6 +735,14 @@
                                                                     { "label":  "Official Steam announcements", "url":  "https://steamcommunity.com/app/5527800/allnews/" }
                                                                 ],
                                                "verifiedDate":  "2026-11-28"
+                                           },
+                                           {
+                                               "kind":  "official",
+                                               "text":  "As of version 1.0.11, New Game+ is available after an asteroid impact. This does not by itself establish new achievement unlock requirements.",
+                                               "sourceUrls":  [
+                                                                    { "label":  "Official Steam announcements", "url":  "https://steamcommunity.com/app/5527800/allnews/" }
+                                                                ],
+                                               "verifiedDate":  "2026-11-30"
                                            }
                                        ],
                              "sourceUrl":  "https://steamcommunity.com/achievements/5527800",
@@ -771,6 +787,14 @@
                                                                     { "label":  "Wikily telescope reference", "url":  "https://wikily.gg/no-asteroids/ship/telescope" }
                                                                 ],
                                                "verifiedDate":  "2026-11-28"
+                                           },
+                                           {
+                                               "kind":  "official",
+                                               "text":  "Update 1.0.11 improves telescope loading. It does not announce changes to the achievement's required locations.",
+                                               "sourceUrls":  [
+                                                                    { "label":  "Official Steam announcements", "url":  "https://steamcommunity.com/app/5527800/allnews/" }
+                                                                ],
+                                               "verifiedDate":  "2026-11-30"
                                            }
                                        ],
                              "sourceUrl":  "https://steamcommunity.com/achievements/5527800",
@@ -1152,14 +1176,21 @@
                              "tips":  null,
                              "notes":  [
                                            {
-                                               "kind":  "community",
-                                               "text":  "Community references suggest collecting an emergency ampoule from the ship's first-aid box before the shift. It reportedly provides about 15 extra seconds when oxygen runs out. Patch 1.0.8 fixed premature first-aid consumption.",
+                                               "kind":  "official",
+                                               "text":  "Before a shift, collect the emergency ampoule from the first-aid box in the hangar, to the left of the suit terminal. The developer confirmed that Second Wind requires your normal oxygen supply to run out; update 1.0.8 fixed premature first-aid consumption.",
                                                "sourceUrls":  [
-                                                                    { "label":  "Wikily Second wind reference", "url":  "https://wikily.gg/no-asteroids/achievements/second-wind" },
-                                                                    { "label":  "Community guide reference", "url":  "https://www.whisperofthehouse.com/no-asteroids/achievements" },
+                                                                    { "label":  "Developer Second Wind response", "url":  "https://steamcommunity.com/app/5527800/discussions/0/572681713624444020/" },
                                                                     { "label":  "Official Steam announcements", "url":  "https://steamcommunity.com/app/5527800/allnews/" }
                                                                 ],
-                                               "verifiedDate":  "2026-11-28"
+                                               "verifiedDate":  "2026-11-30"
+                                           },
+                                           {
+                                               "kind":  "community",
+                                               "text":  "A November 28 gameplay guide reports that the emergency ampoule provides about 15 seconds of reserve oxygen and recommends returning to the lander as soon as it activates. This timing has not been independently tested by this site.",
+                                               "sourceUrls":  [
+                                                                    { "label":  "Second Wind gameplay guide", "url":  "https://www.destructoid.com/how-to-unlock-second-wind-in-no-asteroids/" }
+                                                                ],
+                                               "verifiedDate":  "2026-11-30"
                                            }
                                        ],
                              "sourceUrl":  "https://steamcommunity.com/achievements/5527800",
@@ -1232,6 +1263,14 @@
                                                                     { "label":  "Official cleaning update", "url":  "https://store.steampowered.com/news/app/5527800/view/698782503191707691" }
                                                                 ],
                                                "verifiedDate":  "2026-11-28"
+                                           },
+                                           {
+                                               "kind":  "official",
+                                               "text":  "Update 1.0.11 improves the cleaning spray and makes the final patches of dirt easier to remove. This is a general cleaning improvement, not a change to the official lander achievement condition.",
+                                               "sourceUrls":  [
+                                                                    { "label":  "Official Steam announcements", "url":  "https://steamcommunity.com/app/5527800/allnews/" }
+                                                                ],
+                                               "verifiedDate":  "2026-11-30"
                                            }
                                        ],
                              "sourceUrl":  "https://steamcommunity.com/achievements/5527800",

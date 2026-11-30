@@ -1,14 +1,16 @@
 import achievementsData from "../data/achievements.json";
 import AchievementTracker from "./tracker";
+import TrackedGuideLink from "./tracked-guide-link";
 
 export default function HomePage() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "WebApplication",
     name: "No Asteroids Achievement Tracker",
+    url: "https://www.noasteroids.space/",
     applicationCategory: "GameApplication",
     operatingSystem: "Any web browser",
-    description: "Track all 65 No Asteroids Steam achievements with a private browser-local checklist.",
+    description: "Browse all 65 No Asteroids Steam achievements, read focused unlock guides, and track progress locally.",
     offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
   };
 
@@ -22,9 +24,36 @@ export default function HomePage() {
           <h2 id="patch-notes-title">Achievement-related patch notes</h2>
         </div>
         <div>
-          <p>Recent updates address co-op achievement issues and unreachable asteroid fragments. No Rush also has an optional blackout prevention setting. Custom asteroid beta saves are separate from the main campaign; Steam achievement eligibility in custom games has not been confirmed here.</p>
-          <p className="checked-date">Patch notes checked November 28, 2026</p>
+          <p>Game update 1.0.11 (November 29, 2026) improves cleaning, telescope loading and co-op mining. It also lets crew bots operate the Lance and Slicer, adds New Game+ after an asteroid impact, and includes a fix for lost mining progress when quitting immediately after a shift. Achievement rarity is a separate dated Steam snapshot.</p>
+          <p className="checked-date">Patch notes checked November 30, 2026</p>
           <a href="https://steamcommunity.com/app/5527800/allnews/" target="_blank" rel="noreferrer">See the official Steam announcements</a>
+        </div>
+      </section>
+      <section className="guide-index" id="achievement-guides" aria-labelledby="achievement-guides-title">
+        <div className="guide-index-heading">
+          <p className="eyebrow">Achievement guides</p>
+          <h2 id="achievement-guides-title">Answers for the achievements players search for</h2>
+          <p>Focused guides separate official information from source-reported observations and keep uncertain conditions clearly labeled.</p>
+        </div>
+        <div className="guide-card-grid">
+          <TrackedGuideLink className="guide-card" href="/hidden-achievements" guideSlug="hidden-achievements">
+            <span>Spoiler-controlled guide</span>
+            <h3>Hidden achievement</h3>
+            <p>Reveal Not in the plan, find the self-destruct control, and understand the reported save impact.</p>
+            <strong>Open hidden achievement guide →</strong>
+          </TrackedGuideLink>
+          <TrackedGuideLink className="guide-card" href="/achievements/second-wind" guideSlug="second-wind">
+            <span>Emergency ampoule</span>
+            <h3>Second Wind</h3>
+            <p>Find the ampoule, trigger the emergency supply, and troubleshoot an unexpected blackout.</p>
+            <strong>Open Second Wind guide →</strong>
+          </TrackedGuideLink>
+          <TrackedGuideLink className="guide-card" href="/guides/lance-vs-slicer" guideSlug="lance-vs-slicer">
+            <span>Late-game tools</span>
+            <h3>Lance vs Slicer</h3>
+            <p>Compare the two tools, their observed Workshop figures, unlock route, and mining styles.</p>
+            <strong>Open tool comparison →</strong>
+          </TrackedGuideLink>
         </div>
       </section>
       <section className="content-section" aria-labelledby="how-it-works">

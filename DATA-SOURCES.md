@@ -2,6 +2,8 @@
 
 Last checked: 2026-11-28 (Asia/Shanghai)
 
+Guide and patch-note research last checked: 2026-11-30 (Asia/Shanghai). The latest incorporated official release is version 1.0.11 from November 29, 2026. This content check does not replace the separate 2026-11-28 complete Steam schema and rarity snapshot.
+
 ## Primary source
 
 - Steam App ID: `5527800`
@@ -43,3 +45,13 @@ The 2026-11-28 mechanical check returned exactly the existing 65 IDs from the of
 ## Next research task
 
 Classify the achievements from their official descriptions, then investigate only the achievements whose official text is ambiguous or whose practical unlock requirements may differ from the displayed description. Record supporting URLs and keep uncertain claims marked as unverified.
+
+## Guide research added on 2026-11-30
+
+- Official update history: https://steamcommunity.com/app/5527800/allnews/
+- Hidden achievement developer response: https://steamcommunity.com/app/5527800/discussions/0/572681713624353112/
+- Second Wind developer response: https://steamcommunity.com/app/5527800/discussions/0/572681713624444020/
+- Official campaign-copy update: https://store.steampowered.com/news/app/5527800/view/698782503191707723
+- Official late-game tool update: https://store.steampowered.com/news/app/5527800/view/698782503191707978
+
+Third-party gameplay references are labeled as source-reported observations in the published guides and are not stored as confirmed `unlockCondition` values.

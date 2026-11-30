@@ -2,6 +2,8 @@
 
 import Image from "next/image";
 import { useEffect, useMemo, useRef, useState } from "react";
+import { trackAnalyticsEvent } from "./analytics";
+import TrackedGuideLink from "./tracked-guide-link";
 
 type AchievementNote = {
   kind: string;
@@ -38,6 +40,12 @@ const APP_ID = 5527800;
 const BACKUP_SCHEMA_VERSION = 1;
 const MAX_BACKUP_SIZE = 256 * 1024;
 const HASH_PREFIX = "achievement-";
+
+const achievementGuides: Record<string, { href: string; guideSlug: string; label: string }> = {
+  ACH_DESTRUCT: { href: "/hidden-achievements", guideSlug: "hidden-achievements", label: "Hidden achievement guide" },
+  ACH_AMPOULE: { href: "/achievements/second-wind", guideSlug: "second-wind", label: "Second Wind guide" },
+  ACH_TOOLS: { href: "/guides/lance-vs-slicer", guideSlug: "lance-vs-slicer", label: "Lance vs Slicer guide" },
+};
 
 const categoryLabels: Record<string, string> = {
   "economy-and-orders": "Economy & orders",
@@ -80,6 +88,12 @@ export default function AchievementTracker({ achievements, raritySnapshotDate }:
   useEffect(() => {
     if (loaded) window.localStorage.setItem(STORAGE_KEY, JSON.stringify([...completed]));
   }, [completed, loaded]);
+
+  useEffect(() => {
+    if (!query.trim()) return;
+    const timeout = window.setTimeout(() => trackAnalyticsEvent("achievement_search"), 600);
+    return () => window.clearTimeout(timeout);
+  }, [query]);
 
   useEffect(() => {
     function focusHashAchievement() {
@@ -149,12 +163,21 @@ export default function AchievementTracker({ achievements, raritySnapshotDate }:
   const percent = achievements.length ? Math.round((completedCount / achievements.length) * 100) : 0;
 
   function toggleAchievement(id: string) {
+    const wasCompleted = completed.has(id);
     setCompleted((current) => {
       const next = new Set(current);
-      if (next.has(id)) next.delete(id);
+      if (wasCompleted) next.delete(id);
       else next.add(id);
       return next;
     });
+    const achievement = achievements.find((item) => item.id === id);
+    trackAnalyticsEvent(wasCompleted ? "achievement_unchecked" : "achievement_checked", achievement ? { category: achievement.category } : {});
+  }
+
+  function changeFilter(filterType: string, nextValue: string, currentValue: string, update: (value: string) => void) {
+    if (nextValue === currentValue) return;
+    update(nextValue);
+    trackAnalyticsEvent("achievement_filter", { filter_type: filterType });
   }
 
   function resetProgress() {
@@ -181,6 +204,7 @@ export default function AchievementTracker({ achievements, raritySnapshotDate }:
     link.click();
     URL.revokeObjectURL(url);
     setBackupMessage("Progress exported to a local JSON file.");
+    trackAnalyticsEvent("progress_export");
   }
 
   async function importProgress(file: File | undefined) {
@@ -205,6 +229,7 @@ export default function AchievementTracker({ achievements, raritySnapshotDate }:
 
       setCompleted((current) => new Set([...current, ...knownIds]));
       setBackupMessage(`Imported ${knownIds.length} achievement${knownIds.length === 1 ? "" : "s"}${unknownCount ? `; ignored ${unknownCount} unknown ID${unknownCount === 1 ? "" : "s"}` : ""}. Existing progress was kept.`);
+      trackAnalyticsEvent("progress_import");
     } catch {
       setBackupMessage(invalidMessage);
     } finally {
@@ -265,14 +290,14 @@ export default function AchievementTracker({ achievements, raritySnapshotDate }:
           </label>
           <label>
             <span>Category</span>
-            <select value={category} onChange={(event) => setCategory(event.target.value)}>
+            <select value={category} onChange={(event) => changeFilter("category", event.target.value, category, setCategory)}>
               <option value="all">All categories</option>
               {categories.map((item) => <option key={item} value={item}>{categoryLabels[item] ?? item}</option>)}
             </select>
           </label>
           <label>
             <span>Status</span>
-            <select value={status} onChange={(event) => setStatus(event.target.value)}>
+            <select value={status} onChange={(event) => changeFilter("status", event.target.value, status, setStatus)}>
               <option value="all">All statuses</option>
               <option value="incomplete">Not completed</option>
               <option value="completed">Completed</option>
@@ -280,7 +305,7 @@ export default function AchievementTracker({ achievements, raritySnapshotDate }:
           </label>
           <label>
             <span>Visibility</span>
-            <select value={visibility} onChange={(event) => setVisibility(event.target.value)}>
+            <select value={visibility} onChange={(event) => changeFilter("visibility", event.target.value, visibility, setVisibility)}>
               <option value="all">All achievements</option>
               <option value="hidden">Hidden only</option>
               <option value="visible">Visible only</option>
@@ -288,7 +313,7 @@ export default function AchievementTracker({ achievements, raritySnapshotDate }:
           </label>
           <label>
             <span>Sort by</span>
-            <select value={sortOrder} onChange={(event) => setSortOrder(event.target.value as SortOrder)}>
+            <select value={sortOrder} onChange={(event) => changeFilter("sort", event.target.value, sortOrder, (value) => setSortOrder(value as SortOrder))}>
               <option value="default">Default</option>
               <option value="rarest">Rarest first</option>
               <option value="common">Most common first</option>
@@ -315,7 +340,7 @@ export default function AchievementTracker({ achievements, raritySnapshotDate }:
             const categoryItems = achievements.filter((achievement) => achievement.category === item);
             const done = categoryItems.filter((achievement) => completed.has(achievement.id)).length;
             return (
-              <button key={item} className={category === item ? "active" : ""} onClick={() => setCategory(category === item ? "all" : item)}>
+              <button key={item} className={category === item ? "active" : ""} onClick={() => changeFilter("category", category === item ? "all" : item, category, setCategory)}>
                 <span>{categoryLabels[item] ?? item}</span><strong>{done}/{categoryItems.length}</strong>
               </button>
             );
@@ -334,6 +359,7 @@ export default function AchievementTracker({ achievements, raritySnapshotDate }:
                 verifiedDate: achievement.tipVerifiedDate ?? achievement.verifiedDate,
               }] : []);
               const accessibleName = isRevealed ? achievement.name : "hidden achievement";
+              const guide = achievementGuides[achievement.id];
 
               return (
                 <article
@@ -359,7 +385,7 @@ export default function AchievementTracker({ achievements, raritySnapshotDate }:
                         <p>{achievement.officialDescription}</p>
                         <span className="category-label">{categoryLabels[achievement.category] ?? achievement.category}</span>
                         {notes.length > 0 && (
-                          <details className="achievement-note">
+                          <details className="achievement-note" onToggle={(event) => { if (event.currentTarget.open) trackAnalyticsEvent("achievement_hint_open"); }}>
                             <summary>Source-backed {notes.length === 1 ? "note" : "notes"}</summary>
                             {notes.map((note, noteIndex) => (
                               <div className="note-entry" key={`${achievement.id}-${note.kind}-${noteIndex}`}>
@@ -382,6 +408,9 @@ export default function AchievementTracker({ achievements, raritySnapshotDate }:
                         <button type="button" onClick={() => revealHiddenAchievement(achievement.id)}>Reveal hidden achievement</button>
                       </div>
                     )}
+                    {guide && (
+                      <TrackedGuideLink className="card-guide-link" href={guide.href} guideSlug={guide.guideSlug}>{guide.label}</TrackedGuideLink>
+                    )}
                     <button className="share-link" type="button" onClick={() => void copyAchievementLink(achievement.id)}>
                       {copiedAchievementId === achievement.id ? "Link copied" : "Copy achievement link"}
                     </button>
@@ -397,7 +426,7 @@ export default function AchievementTracker({ achievements, raritySnapshotDate }:
         ) : (
           <div className="empty-state">
             <strong>No achievements match these filters.</strong>
-            <button className="text-button" onClick={() => { setQuery(""); setCategory("all"); setStatus("all"); setVisibility("all"); setSortOrder("default"); }}>Clear filters</button>
+            <button className="text-button" onClick={() => { setQuery(""); setCategory("all"); setStatus("all"); setVisibility("all"); setSortOrder("default"); trackAnalyticsEvent("achievement_filter", { filter_type: "clear_all" }); }}>Clear filters</button>
           </div>
         )}
       </section>

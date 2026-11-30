@@ -3,28 +3,28 @@ import Link from "next/link";
 import Script from "next/script";
 import "./globals.css";
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://no-asteroids-achievement-tracker.vercel.app";
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.noasteroids.space";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "No Asteroids Achievements Tracker & Checklist",
+    default: "No Asteroids Achievements Guide & Tracker – All 65",
     template: "%s | No Asteroids Tracker",
   },
   description:
-    "Track all 65 No Asteroids Steam achievements, filter hidden achievements, and save your checklist progress locally in your browser.",
+    "Browse all 65 Steam achievements, find hidden achievement and Second Wind unlock tips, compare late-game tools, and track progress locally.",
   alternates: { canonical: "/" },
   openGraph: {
     type: "website",
     url: "/",
     siteName: "No Asteroids Achievement Tracker",
-    title: "No Asteroids Achievements Tracker & Checklist",
-    description: "A fast, private checklist for all 65 No Asteroids Steam achievements.",
+    title: "No Asteroids Achievements Guide & Tracker – All 65",
+    description: "Browse all 65 Steam achievements, find focused unlock guides, compare late-game tools, and track progress locally.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "No Asteroids Achievements Tracker & Checklist",
-    description: "Track all 65 Steam achievements and keep your progress in your browser.",
+    title: "No Asteroids Achievements Guide & Tracker – All 65",
+    description: "Browse achievement guides and keep your No Asteroids progress in your browser.",
   },
 };
 
