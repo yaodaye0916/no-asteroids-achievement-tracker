@@ -25,8 +25,13 @@ export default function HomePage() {
         </div>
         <div>
           <p>Game update 1.0.11 (November 29, 2026) improves cleaning, telescope loading and co-op mining. It also lets crew bots operate the Lance and Slicer, adds New Game+ after an asteroid impact, and includes a fix for lost mining progress when quitting immediately after a shift. Achievement rarity is a separate dated Steam snapshot.</p>
-          <p className="checked-date">Patch notes checked November 30, 2026</p>
-          <a href="https://steamcommunity.com/app/5527800/allnews/" target="_blank" rel="noreferrer">See the official Steam announcements</a>
+          <p><strong>Update 1.0.12 (November 30, 2026)</strong> adds bismuth, uranium and diamond to newly generated asteroids from year two onward, extends New Game+ through year 16, changes Slicer firing behavior and adjusts the low-air warning for larger oxygen tanks. Existing asteroid layouts are preserved.</p>
+          <p><strong>Hotfix 1.0.13 (December 1, 2026)</strong> addresses campaign saves that appeared missing after the previous update and restores the HUD. If your campaign still does not appear under Continue, contact the developers through Steam Discussions or Discord. Future updates are planned to enter beta testing before public release.</p>
+          <p className="checked-date">Patch notes checked December 2, 2026</p>
+          <div className="patch-links">
+            <a href="https://steamcommunity.com/games/5527800/announcements/detail/698782503191710464" target="_blank" rel="noreferrer">Official Update 1.0.12 announcement</a>
+            <a href="https://steamcommunity.com/games/5527800/announcements/detail/698782503191710745" target="_blank" rel="noreferrer">Official Hotfix 1.0.13 announcement</a>
+          </div>
         </div>
       </section>
       <section className="guide-index" id="achievement-guides" aria-labelledby="achievement-guides-title">
@@ -84,7 +89,7 @@ export default function HomePage() {
         <h2 id="faq-title">No Asteroids achievement FAQ</h2>
         <details>
           <summary>How many achievements does No Asteroids have?</summary>
-          <p>No Asteroids currently has 65 Steam achievements. This tracker uses the public Steam schema checked on November 28, 2026.</p>
+          <p>No Asteroids currently has 65 Steam achievements. This tracker uses the public Steam schema checked on December 2, 2026.</p>
         </details>
         <details>
           <summary>Does the tracker upload my progress?</summary>

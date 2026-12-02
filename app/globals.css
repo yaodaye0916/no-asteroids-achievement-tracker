@@ -197,6 +197,7 @@ button, select { cursor: pointer; }
 .update-section p { margin: 0 0 12px; color: var(--muted); }
 .update-section a { color: var(--mint); font-size: 13px; text-underline-offset: 3px; }
 .update-section .checked-date { color: var(--dim); font-size: 11px; text-transform: uppercase; letter-spacing: .08em; }
+.patch-links { display: flex; flex-wrap: wrap; gap: 8px 18px; }
 
 .guide-index { padding: 72px 0 84px; border-top: 1px solid var(--line); }
 .guide-index-heading { max-width: 720px; margin-bottom: 28px; }

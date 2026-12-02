@@ -9,8 +9,8 @@
                    "publicPage":  "https://steamcommunity.com/achievements/5527800",
                    "secondaryCheck":  "https://steamdb.info/app/5527800/stats/",
                    "globalStatsApi":  "https://api.steampowered.com/ISteamUserStats/GetGlobalAchievementPercentagesForApp/v2/?gameid=5527800",
-                   "globalStatsRetrievedDate":  "2026-11-28",
-                   "retrievedDate":  "2026-11-28",
+                   "globalStatsRetrievedDate":  "2026-12-02",
+                   "retrievedDate":  "2026-12-02",
                    "language":  "english",
                    "schemaHash":  2104938099,
                    "schemaVersion":  14
@@ -25,13 +25,13 @@
                              "icon":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/a63a3c3c85739b4ea724ba03b388d12d9d4c0430.jpg",
                              "iconLocked":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/1617a13fac2604593d9639ffd9bcde6c7a7d2551.jpg",
                              "hidden":  false,
-                             "globalUnlockPercent":  94.5,
+                             "globalUnlockPercent":  95.4,
                              "archived":  false,
                              "category":  "museum-and-finds",
                              "unlockCondition":  null,
                              "tips":  null,
                              "sourceUrl":  "https://steamcommunity.com/achievements/5527800",
-                             "verifiedDate":  "2026-11-25",
+                             "verifiedDate":  "2026-12-02",
                              "verificationStatus":  "official-metadata-only"
                          },
                          {
@@ -42,13 +42,13 @@
                              "icon":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/159944acfc694a0dd21135a4b2ac36e44091746e.jpg",
                              "iconLocked":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/d6b87930a07042404cfd458774ec8b2f0c85463f.jpg",
                              "hidden":  false,
-                             "globalUnlockPercent":  80.1,
+                             "globalUnlockPercent":  85.4,
                              "archived":  false,
                              "category":  "museum-and-finds",
                              "unlockCondition":  null,
                              "tips":  null,
                              "sourceUrl":  "https://steamcommunity.com/achievements/5527800",
-                             "verifiedDate":  "2026-11-25",
+                             "verifiedDate":  "2026-12-02",
                              "verificationStatus":  "official-metadata-only"
                          },
                          {
@@ -59,7 +59,7 @@
                              "icon":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/bb4917a987067d0a38f58d27cb727a575f93ed07.jpg",
                              "iconLocked":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/fcce9e743a115e69b94e88efeda75bf1ec31a173.jpg",
                              "hidden":  false,
-                             "globalUnlockPercent":  30.7,
+                             "globalUnlockPercent":  38.5,
                              "archived":  false,
                              "category":  "museum-and-finds",
                              "unlockCondition":  null,
@@ -76,7 +76,7 @@
                                            }
                                        ],
                              "sourceUrl":  "https://steamcommunity.com/achievements/5527800",
-                             "verifiedDate":  "2026-11-25",
+                             "verifiedDate":  "2026-12-02",
                              "verificationStatus":  "official-metadata-only"
                          },
                          {
@@ -87,13 +87,13 @@
                              "icon":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/e3a97c9472836d2ac626d6b690e98b60032ede07.jpg",
                              "iconLocked":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/7db42c2e0b00b78eb7acba2328acdb6dcb529cd5.jpg",
                              "hidden":  false,
-                             "globalUnlockPercent":  36.4,
+                             "globalUnlockPercent":  44.8,
                              "archived":  false,
                              "category":  "museum-and-finds",
                              "unlockCondition":  null,
                              "tips":  null,
                              "sourceUrl":  "https://steamcommunity.com/achievements/5527800",
-                             "verifiedDate":  "2026-11-25",
+                             "verifiedDate":  "2026-12-02",
                              "verificationStatus":  "official-metadata-only"
                          },
                          {
@@ -104,13 +104,13 @@
                              "icon":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/283b453bb007097e2f0f3ef1bcbcade17c906365.jpg",
                              "iconLocked":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/abed0bb31dde5ebcd6a983656cb3408a3293dbaf.jpg",
                              "hidden":  false,
-                             "globalUnlockPercent":  38.4,
+                             "globalUnlockPercent":  47.4,
                              "archived":  false,
                              "category":  "museum-and-finds",
                              "unlockCondition":  null,
                              "tips":  null,
                              "sourceUrl":  "https://steamcommunity.com/achievements/5527800",
-                             "verifiedDate":  "2026-11-25",
+                             "verifiedDate":  "2026-12-02",
                              "verificationStatus":  "official-metadata-only"
                          },
                          {
@@ -121,13 +121,13 @@
                              "icon":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/de1e9a6df46c47e6d60924b30fae3e717af77ac2.jpg",
                              "iconLocked":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/35df2ba3b896afe418b7e820384aa896e59a7cde.jpg",
                              "hidden":  false,
-                             "globalUnlockPercent":  45.3,
+                             "globalUnlockPercent":  55.3,
                              "archived":  false,
                              "category":  "museum-and-finds",
                              "unlockCondition":  null,
                              "tips":  null,
                              "sourceUrl":  "https://steamcommunity.com/achievements/5527800",
-                             "verifiedDate":  "2026-11-25",
+                             "verifiedDate":  "2026-12-02",
                              "verificationStatus":  "official-metadata-only"
                          },
                          {
@@ -138,13 +138,13 @@
                              "icon":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/1fb179f09a8b9b62633121563d42ef3f3ad13849.jpg",
                              "iconLocked":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/9381ff95eec03b9bbc44d51b5077ff8304c8f2ba.jpg",
                              "hidden":  false,
-                             "globalUnlockPercent":  46.0,
+                             "globalUnlockPercent":  56,
                              "archived":  false,
                              "category":  "museum-and-finds",
                              "unlockCondition":  null,
                              "tips":  null,
                              "sourceUrl":  "https://steamcommunity.com/achievements/5527800",
-                             "verifiedDate":  "2026-11-25",
+                             "verifiedDate":  "2026-12-02",
                              "verificationStatus":  "official-metadata-only"
                          },
                          {
@@ -155,13 +155,13 @@
                              "icon":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/67674201951a2a7f15f5e546c1644c9be59e1dea.jpg",
                              "iconLocked":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/d198bbfea27a7a8b16e121e6aeaaf1260887f147.jpg",
                              "hidden":  false,
-                             "globalUnlockPercent":  47.0,
+                             "globalUnlockPercent":  57.2,
                              "archived":  false,
                              "category":  "museum-and-finds",
                              "unlockCondition":  null,
                              "tips":  null,
                              "sourceUrl":  "https://steamcommunity.com/achievements/5527800",
-                             "verifiedDate":  "2026-11-25",
+                             "verifiedDate":  "2026-12-02",
                              "verificationStatus":  "official-metadata-only"
                          },
                          {
@@ -172,13 +172,13 @@
                              "icon":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/f7b29fee9f3727e812278feef5fa6a0eafdd6f4d.jpg",
                              "iconLocked":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/cd3ac71f36b94260a68f2bfb8b69bef04e87fd97.jpg",
                              "hidden":  false,
-                             "globalUnlockPercent":  73.8,
+                             "globalUnlockPercent":  80.9,
                              "archived":  false,
                              "category":  "museum-and-finds",
                              "unlockCondition":  null,
                              "tips":  null,
                              "sourceUrl":  "https://steamcommunity.com/achievements/5527800",
-                             "verifiedDate":  "2026-11-25",
+                             "verifiedDate":  "2026-12-02",
                              "verificationStatus":  "official-metadata-only"
                          },
                          {
@@ -189,13 +189,13 @@
                              "icon":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/acd2ed325083d28bdcacd657330e93aedbd4bd7b.jpg",
                              "iconLocked":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/b5b852cd26cdba0231719719ac937db2af419a7a.jpg",
                              "hidden":  false,
-                             "globalUnlockPercent":  46.1,
+                             "globalUnlockPercent":  56.5,
                              "archived":  false,
                              "category":  "museum-and-finds",
                              "unlockCondition":  null,
                              "tips":  null,
                              "sourceUrl":  "https://steamcommunity.com/achievements/5527800",
-                             "verifiedDate":  "2026-11-25",
+                             "verifiedDate":  "2026-12-02",
                              "verificationStatus":  "official-metadata-only"
                          },
                          {
@@ -206,13 +206,13 @@
                              "icon":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/4b2f9fa18c19bbd3c555aa0c0fb6048b76fd3bdd.jpg",
                              "iconLocked":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/11bfd8038830eb86fa704179ead7fe7ad0d75ad2.jpg",
                              "hidden":  false,
-                             "globalUnlockPercent":  64.4,
+                             "globalUnlockPercent":  73.9,
                              "archived":  false,
                              "category":  "exploration-and-events",
                              "unlockCondition":  null,
                              "tips":  null,
                              "sourceUrl":  "https://steamcommunity.com/achievements/5527800",
-                             "verifiedDate":  "2026-11-25",
+                             "verifiedDate":  "2026-12-02",
                              "verificationStatus":  "official-metadata-only"
                          },
                          {
@@ -223,7 +223,7 @@
                              "icon":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/c71a53c19d0822f65a67a19d2aa88a9be6b22c8c.jpg",
                              "iconLocked":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/5c3d794bb92addffe6e497489d168c669619e566.jpg",
                              "hidden":  false,
-                             "globalUnlockPercent":  41.5,
+                             "globalUnlockPercent":  48.8,
                              "archived":  false,
                              "category":  "museum-and-finds",
                              "unlockCondition":  null,
@@ -240,7 +240,7 @@
                                            }
                                        ],
                              "sourceUrl":  "https://steamcommunity.com/achievements/5527800",
-                             "verifiedDate":  "2026-11-25",
+                             "verifiedDate":  "2026-12-02",
                              "verificationStatus":  "official-metadata-only"
                          },
                          {
@@ -251,13 +251,23 @@
                              "icon":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/80e885aabfb9226d360787546162b53bca564b33.jpg",
                              "iconLocked":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/d7355c47434cb257c1fef2603178550c98da9dbc.jpg",
                              "hidden":  false,
-                             "globalUnlockPercent":  76.2,
+                             "globalUnlockPercent":  82.6,
                              "archived":  false,
                              "category":  "exploration-and-events",
                              "unlockCondition":  null,
                              "tips":  null,
+                             "notes":  [
+                                           {
+                                               "kind":  "official",
+                                               "text":  "Update 1.0.12 introduces three additional minerals in newly generated asteroids from year two onward. Steam still describes Mineralogist as finding eight minerals. Whether the new minerals affect its unlock logic is unconfirmed.",
+                                               "sourceUrls":  [
+                                                                    { "label":  "Official Update 1.0.12 announcement", "url":  "https://steamcommunity.com/games/5527800/announcements/detail/698782503191710464" }
+                                                                ],
+                                               "verifiedDate":  "2026-12-02"
+                                           }
+                                       ],
                              "sourceUrl":  "https://steamcommunity.com/achievements/5527800",
-                             "verifiedDate":  "2026-11-25",
+                             "verifiedDate":  "2026-12-02",
                              "verificationStatus":  "official-metadata-only"
                          },
                          {
@@ -268,13 +278,13 @@
                              "icon":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/0e32dfe30887bd3ec659fe8543a12938dd23c176.jpg",
                              "iconLocked":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/9edb6c2641e08cb939426bfe7e8f19a4e43ad905.jpg",
                              "hidden":  false,
-                             "globalUnlockPercent":  87.5,
+                             "globalUnlockPercent":  89.8,
                              "archived":  false,
                              "category":  "progress-milestones",
                              "unlockCondition":  null,
                              "tips":  null,
                              "sourceUrl":  "https://steamcommunity.com/achievements/5527800",
-                             "verifiedDate":  "2026-11-25",
+                             "verifiedDate":  "2026-12-02",
                              "verificationStatus":  "official-metadata-only"
                          },
                          {
@@ -285,13 +295,13 @@
                              "icon":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/048dec38a4589771c50cfd108c59284a18043ae0.jpg",
                              "iconLocked":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/65190ec30d610a212e70f14d9cee813e45d62093.jpg",
                              "hidden":  false,
-                             "globalUnlockPercent":  73.5,
+                             "globalUnlockPercent":  80.6,
                              "archived":  false,
                              "category":  "progress-milestones",
                              "unlockCondition":  null,
                              "tips":  null,
                              "sourceUrl":  "https://steamcommunity.com/achievements/5527800",
-                             "verifiedDate":  "2026-11-25",
+                             "verifiedDate":  "2026-12-02",
                              "verificationStatus":  "official-metadata-only"
                          },
                          {
@@ -302,13 +312,13 @@
                              "icon":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/97607c91348a675d158499374d26f5633cc457db.jpg",
                              "iconLocked":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/f019cb81ee5570a9d03100dab04398863ec7d45b.jpg",
                              "hidden":  false,
-                             "globalUnlockPercent":  57.7,
+                             "globalUnlockPercent":  70.5,
                              "archived":  false,
                              "category":  "progress-milestones",
                              "unlockCondition":  null,
                              "tips":  null,
                              "sourceUrl":  "https://steamcommunity.com/achievements/5527800",
-                             "verifiedDate":  "2026-11-25",
+                             "verifiedDate":  "2026-12-02",
                              "verificationStatus":  "official-metadata-only"
                          },
                          {
@@ -319,13 +329,13 @@
                              "icon":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/b00b7e05ff2a99e99135051fe283363fe2b90755.jpg",
                              "iconLocked":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/a3fac88edde1086d1588a3012ffe8320d9576e1c.jpg",
                              "hidden":  false,
-                             "globalUnlockPercent":  50.0,
+                             "globalUnlockPercent":  64.9,
                              "archived":  false,
                              "category":  "progress-milestones",
                              "unlockCondition":  null,
                              "tips":  null,
                              "sourceUrl":  "https://steamcommunity.com/achievements/5527800",
-                             "verifiedDate":  "2026-11-25",
+                             "verifiedDate":  "2026-12-02",
                              "verificationStatus":  "official-metadata-only"
                          },
                          {
@@ -336,7 +346,7 @@
                              "icon":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/4f155a11c311744f620e51910c18744bfd16d4d5.jpg",
                              "iconLocked":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/96e878b679e16339ac0b3751ff5aab81c23da335.jpg",
                              "hidden":  false,
-                             "globalUnlockPercent":  48.6,
+                             "globalUnlockPercent":  64,
                              "archived":  false,
                              "category":  "endings-and-challenges",
                              "unlockCondition":  null,
@@ -353,7 +363,7 @@
                                            }
                                        ],
                              "sourceUrl":  "https://steamcommunity.com/achievements/5527800",
-                             "verifiedDate":  "2026-11-25",
+                             "verifiedDate":  "2026-12-02",
                              "verificationStatus":  "official-metadata-only"
                          },
                          {
@@ -364,7 +374,7 @@
                              "icon":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/8b7161da8062b5478c3546571f0b76e530b4ec70.jpg",
                              "iconLocked":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/96d17b90cab1aa46b74c91a2bff324ac2629087d.jpg",
                              "hidden":  false,
-                             "globalUnlockPercent":  17.3,
+                             "globalUnlockPercent":  25,
                              "archived":  false,
                              "category":  "endings-and-challenges",
                              "unlockCondition":  null,
@@ -390,7 +400,7 @@
                                            }
                                        ],
                              "sourceUrl":  "https://steamcommunity.com/achievements/5527800",
-                             "verifiedDate":  "2026-11-25",
+                             "verifiedDate":  "2026-12-02",
                              "verificationStatus":  "official-metadata-only"
                          },
                          {
@@ -401,13 +411,13 @@
                              "icon":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/f7bcab1e1c11ce773df9f592b190848bb1002d88.jpg",
                              "iconLocked":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/838ddffb925dadf81d5253c4e4c97085ccfe2af8.jpg",
                              "hidden":  false,
-                             "globalUnlockPercent":  87.8,
+                             "globalUnlockPercent":  90.2,
                              "archived":  false,
                              "category":  "equipment-and-ship-systems",
                              "unlockCondition":  null,
                              "tips":  null,
                              "sourceUrl":  "https://steamcommunity.com/achievements/5527800",
-                             "verifiedDate":  "2026-11-25",
+                             "verifiedDate":  "2026-12-02",
                              "verificationStatus":  "official-metadata-only"
                          },
                          {
@@ -418,7 +428,7 @@
                              "icon":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/9b01f499274c4102acefb76048ff717a1c059699.jpg",
                              "iconLocked":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/6a16ab86a7aa07f519a0b9c56d02537e332e1584.jpg",
                              "hidden":  false,
-                             "globalUnlockPercent":  36.6,
+                             "globalUnlockPercent":  46.4,
                              "archived":  false,
                              "category":  "equipment-and-ship-systems",
                              "unlockCondition":  null,
@@ -426,11 +436,12 @@
                              "notes":  [
                                            {
                                                "kind":  "official",
-                                               "text":  "The workshop offers Lance and Slicer after buying Orbital Strike or Collapsar, according to the 1.0.2 notes. A later update allows these tools to remain available after resale, and version 1.0.11 lets crew bots operate them. Whether all tools must be owned simultaneously is not officially confirmed.",
+                                               "text":  "The workshop offers Lance and Slicer after buying Orbital Strike or Collapsar, according to the 1.0.2 notes. A later update allows these tools to remain available after resale, and version 1.0.11 lets crew bots operate them. In version 1.0.12, the Slicer can fire without a target in range. This change does not establish a new Full toolbox unlock requirement. Whether all tools must be owned simultaneously is not officially confirmed.",
                                                "sourceUrls":  [
-                                                                    { "label":  "Official Steam announcements", "url":  "https://steamcommunity.com/app/5527800/allnews/" }
+                                                                    { "label":  "Official Steam announcements", "url":  "https://steamcommunity.com/app/5527800/allnews/" },
+                                                                    { "label":  "Official Update 1.0.12 announcement", "url":  "https://steamcommunity.com/games/5527800/announcements/detail/698782503191710464" }
                                                                 ],
-                                               "verifiedDate":  "2026-11-30"
+                                               "verifiedDate":  "2026-12-02"
                                            },
                                            {
                                                "kind":  "community",
@@ -443,7 +454,7 @@
                                            }
                                        ],
                              "sourceUrl":  "https://steamcommunity.com/achievements/5527800",
-                             "verifiedDate":  "2026-11-25",
+                             "verifiedDate":  "2026-12-02",
                              "verificationStatus":  "official-metadata-only"
                          },
                          {
@@ -454,13 +465,13 @@
                              "icon":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/74272a7c3c04bad31273bb63dc57f8bc23d71a6c.jpg",
                              "iconLocked":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/293f9471005acc4e4844fe0cc45f6509f482d4d8.jpg",
                              "hidden":  false,
-                             "globalUnlockPercent":  47.0,
+                             "globalUnlockPercent":  60.9,
                              "archived":  false,
                              "category":  "equipment-and-ship-systems",
                              "unlockCondition":  null,
                              "tips":  null,
                              "sourceUrl":  "https://steamcommunity.com/achievements/5527800",
-                             "verifiedDate":  "2026-11-25",
+                             "verifiedDate":  "2026-12-02",
                              "verificationStatus":  "official-metadata-only"
                          },
                          {
@@ -471,13 +482,13 @@
                              "icon":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/bd10d14724f3a7e5307535107b3d663be42eef71.jpg",
                              "iconLocked":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/a63a1c7a02ea5378467f2a86118a1d11756d1875.jpg",
                              "hidden":  false,
-                             "globalUnlockPercent":  70.0,
+                             "globalUnlockPercent":  71.8,
                              "archived":  false,
                              "category":  "ship-life-and-interactions",
                              "unlockCondition":  null,
                              "tips":  null,
                              "sourceUrl":  "https://steamcommunity.com/achievements/5527800",
-                             "verifiedDate":  "2026-11-25",
+                             "verifiedDate":  "2026-12-02",
                              "verificationStatus":  "official-metadata-only"
                          },
                          {
@@ -488,13 +499,13 @@
                              "icon":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/50c16f4b38c4e8e83cf9a00a520c9604a524e15d.jpg",
                              "iconLocked":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/b12f2d54f095587bd3506ec4a9e4ff10c4fef34e.jpg",
                              "hidden":  false,
-                             "globalUnlockPercent":  75.4,
+                             "globalUnlockPercent":  78,
                              "archived":  false,
                              "category":  "ship-life-and-interactions",
                              "unlockCondition":  null,
                              "tips":  null,
                              "sourceUrl":  "https://steamcommunity.com/achievements/5527800",
-                             "verifiedDate":  "2026-11-25",
+                             "verifiedDate":  "2026-12-02",
                              "verificationStatus":  "official-metadata-only"
                          },
                          {
@@ -505,13 +516,13 @@
                              "icon":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/397b078eb4504df9be7742b51a8084829a042801.jpg",
                              "iconLocked":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/267f4030780e991056408d95abb6607a229b2a1f.jpg",
                              "hidden":  false,
-                             "globalUnlockPercent":  92.8,
+                             "globalUnlockPercent":  94.7,
                              "archived":  false,
                              "category":  "exploration-and-events",
                              "unlockCondition":  null,
                              "tips":  null,
                              "sourceUrl":  "https://steamcommunity.com/achievements/5527800",
-                             "verifiedDate":  "2026-11-25",
+                             "verifiedDate":  "2026-12-02",
                              "verificationStatus":  "official-metadata-only"
                          },
                          {
@@ -522,13 +533,13 @@
                              "icon":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/47c25d32e3af3de6ce7ff460c03737ca1aa0b46f.jpg",
                              "iconLocked":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/bbe15dda8530e2e36cb1642e883b18ae5d1ae7d2.jpg",
                              "hidden":  false,
-                             "globalUnlockPercent":  82.1,
+                             "globalUnlockPercent":  87.9,
                              "archived":  false,
                              "category":  "exploration-and-events",
                              "unlockCondition":  null,
                              "tips":  null,
                              "sourceUrl":  "https://steamcommunity.com/achievements/5527800",
-                             "verifiedDate":  "2026-11-25",
+                             "verifiedDate":  "2026-12-02",
                              "verificationStatus":  "official-metadata-only"
                          },
                          {
@@ -539,13 +550,13 @@
                              "icon":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/08bc0a6112cc79a95750b054405da80c318b7b92.jpg",
                              "iconLocked":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/3d5a736551e161021768b8a11f7c3cde2caf34d0.jpg",
                              "hidden":  false,
-                             "globalUnlockPercent":  90.9,
+                             "globalUnlockPercent":  92.7,
                              "archived":  false,
                              "category":  "exploration-and-events",
                              "unlockCondition":  null,
                              "tips":  null,
                              "sourceUrl":  "https://steamcommunity.com/achievements/5527800",
-                             "verifiedDate":  "2026-11-25",
+                             "verifiedDate":  "2026-12-02",
                              "verificationStatus":  "official-metadata-only"
                          },
                          {
@@ -556,7 +567,7 @@
                              "icon":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/aa9dae064a651fff0b17c634e1ade7bd1608dd81.jpg",
                              "iconLocked":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/2c47d78fa9a8a1246deb4bb261b52eaff095c627.jpg",
                              "hidden":  false,
-                             "globalUnlockPercent":  5.0,
+                             "globalUnlockPercent":  6.5,
                              "archived":  false,
                              "category":  "endings-and-challenges",
                              "unlockCondition":  null,
@@ -581,7 +592,7 @@
                                            }
                                        ],
                              "sourceUrl":  "https://steamcommunity.com/achievements/5527800",
-                             "verifiedDate":  "2026-11-25",
+                             "verifiedDate":  "2026-12-02",
                              "verificationStatus":  "official-metadata-only"
                          },
                          {
@@ -592,13 +603,13 @@
                              "icon":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/adc76042ecb3f7b13f242b57f39e215c747d540f.jpg",
                              "iconLocked":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/6fa5fd85614aeb6c1db5d76edbd493da0db3a5fd.jpg",
                              "hidden":  false,
-                             "globalUnlockPercent":  96.0,
+                             "globalUnlockPercent":  96.1,
                              "archived":  false,
                              "category":  "economy-and-orders",
                              "unlockCondition":  null,
                              "tips":  null,
                              "sourceUrl":  "https://steamcommunity.com/achievements/5527800",
-                             "verifiedDate":  "2026-11-25",
+                             "verifiedDate":  "2026-12-02",
                              "verificationStatus":  "official-metadata-only"
                          },
                          {
@@ -609,13 +620,13 @@
                              "icon":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/f49ad620bf06171b67701470b76a82bb3aba6985.jpg",
                              "iconLocked":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/17d298746541e753017e05cd9a70283f7acbf700.jpg",
                              "hidden":  false,
-                             "globalUnlockPercent":  90.0,
+                             "globalUnlockPercent":  91.6,
                              "archived":  false,
                              "category":  "equipment-and-ship-systems",
                              "unlockCondition":  null,
                              "tips":  null,
                              "sourceUrl":  "https://steamcommunity.com/achievements/5527800",
-                             "verifiedDate":  "2026-11-25",
+                             "verifiedDate":  "2026-12-02",
                              "verificationStatus":  "official-metadata-only"
                          },
                          {
@@ -626,13 +637,13 @@
                              "icon":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/375f28ce04846a05c2e89eeca70427d51ac65e06.jpg",
                              "iconLocked":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/8f13b92288f4b89f1c31ea1561cf5367ba1b29a8.jpg",
                              "hidden":  false,
-                             "globalUnlockPercent":  97.8,
+                             "globalUnlockPercent":  98.3,
                              "archived":  false,
                              "category":  "economy-and-orders",
                              "unlockCondition":  null,
                              "tips":  null,
                              "sourceUrl":  "https://steamcommunity.com/achievements/5527800",
-                             "verifiedDate":  "2026-11-25",
+                             "verifiedDate":  "2026-12-02",
                              "verificationStatus":  "official-metadata-only"
                          },
                          {
@@ -643,13 +654,13 @@
                              "icon":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/5a2bcbf314ce2552a23aaa162e38f50f137a0090.jpg",
                              "iconLocked":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/3e587ecf6040aaf8f9d895c0450551cc71ab6b9d.jpg",
                              "hidden":  false,
-                             "globalUnlockPercent":  86.4,
+                             "globalUnlockPercent":  88.8,
                              "archived":  false,
                              "category":  "equipment-and-ship-systems",
                              "unlockCondition":  null,
                              "tips":  null,
                              "sourceUrl":  "https://steamcommunity.com/achievements/5527800",
-                             "verifiedDate":  "2026-11-25",
+                             "verifiedDate":  "2026-12-02",
                              "verificationStatus":  "official-metadata-only"
                          },
                          {
@@ -660,13 +671,13 @@
                              "icon":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/6d7f96547552eabcfeda43dbf434dcfcdf076191.jpg",
                              "iconLocked":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/61ebd8ea4e96bb6b25e9d82ca939700938b69745.jpg",
                              "hidden":  false,
-                             "globalUnlockPercent":  85.5,
+                             "globalUnlockPercent":  88.3,
                              "archived":  false,
                              "category":  "equipment-and-ship-systems",
                              "unlockCondition":  null,
                              "tips":  null,
                              "sourceUrl":  "https://steamcommunity.com/achievements/5527800",
-                             "verifiedDate":  "2026-11-25",
+                             "verifiedDate":  "2026-12-02",
                              "verificationStatus":  "official-metadata-only"
                          },
                          {
@@ -677,7 +688,7 @@
                              "icon":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/862b7a39760c4e4f73fc181f998d239a6e54f718.jpg",
                              "iconLocked":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/aaad1699b8e0311ad66f6c189119d5d579eb09d6.jpg",
                              "hidden":  false,
-                             "globalUnlockPercent":  23.6,
+                             "globalUnlockPercent":  29,
                              "archived":  false,
                              "category":  "equipment-and-ship-systems",
                              "unlockCondition":  null,
@@ -694,7 +705,7 @@
                                            }
                                        ],
                              "sourceUrl":  "https://steamcommunity.com/achievements/5527800",
-                             "verifiedDate":  "2026-11-25",
+                             "verifiedDate":  "2026-12-02",
                              "verificationStatus":  "official-metadata-only"
                          },
                          {
@@ -705,13 +716,13 @@
                              "icon":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/b4a8df0693ba64b9687e59380ff7d30d0f73fb4b.jpg",
                              "iconLocked":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/619d9a5b2124ab14afa8acdac531ee26297e0a4e.jpg",
                              "hidden":  false,
-                             "globalUnlockPercent":  80.1,
+                             "globalUnlockPercent":  85.2,
                              "archived":  false,
                              "category":  "economy-and-orders",
                              "unlockCondition":  null,
                              "tips":  null,
                              "sourceUrl":  "https://steamcommunity.com/achievements/5527800",
-                             "verifiedDate":  "2026-11-25",
+                             "verifiedDate":  "2026-12-02",
                              "verificationStatus":  "official-metadata-only"
                          },
                          {
@@ -722,7 +733,7 @@
                              "icon":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/c58fcb75f59e48058e257e6a0bad2932fdfe0016.jpg",
                              "iconLocked":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/b7bf61ef9e6f13a2e51da8383d4bf8d7601e0e33.jpg",
                              "hidden":  false,
-                             "globalUnlockPercent":  35.1,
+                             "globalUnlockPercent":  49.3,
                              "archived":  false,
                              "category":  "endings-and-challenges",
                              "unlockCondition":  null,
@@ -743,10 +754,18 @@
                                                                     { "label":  "Official Steam announcements", "url":  "https://steamcommunity.com/app/5527800/allnews/" }
                                                                 ],
                                                "verifiedDate":  "2026-11-30"
+                                           },
+                                           {
+                                               "kind":  "official",
+                                               "text":  "Update 1.0.12 extends New Game+ through year 16 and allows previously reached campaign years to be replayed with administrator access on the ship computer. No change to the Steam achievement requirement was announced. The same update fixes black screens and stuck menus when a co-op crew completes a contract while the host is aboard; this is not a guarantee that every achievement-related co-op issue is fixed.",
+                                               "sourceUrls":  [
+                                                                    { "label":  "Official Update 1.0.12 announcement", "url":  "https://steamcommunity.com/games/5527800/announcements/detail/698782503191710464" }
+                                                                ],
+                                               "verifiedDate":  "2026-12-02"
                                            }
                                        ],
                              "sourceUrl":  "https://steamcommunity.com/achievements/5527800",
-                             "verifiedDate":  "2026-11-25",
+                             "verifiedDate":  "2026-12-02",
                              "verificationStatus":  "official-metadata-only"
                          },
                          {
@@ -757,13 +776,13 @@
                              "icon":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/741d46ff33d69efdf6ddf2a8825fb96d02dfc7b6.jpg",
                              "iconLocked":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/785c01e5f9cfd1976ed353d77ad059dfcf60bda9.jpg",
                              "hidden":  false,
-                             "globalUnlockPercent":  34.7,
+                             "globalUnlockPercent":  39.9,
                              "archived":  false,
                              "category":  "ship-life-and-interactions",
                              "unlockCondition":  null,
                              "tips":  null,
                              "sourceUrl":  "https://steamcommunity.com/achievements/5527800",
-                             "verifiedDate":  "2026-11-25",
+                             "verifiedDate":  "2026-12-02",
                              "verificationStatus":  "official-metadata-only"
                          },
                          {
@@ -774,7 +793,7 @@
                              "icon":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/75e2781ff6e266083d7931a51eacaa518debe79f.jpg",
                              "iconLocked":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/21f28be6db333f7365fed72043c6310867ee3109.jpg",
                              "hidden":  false,
-                             "globalUnlockPercent":  26.8,
+                             "globalUnlockPercent":  31.9,
                              "archived":  false,
                              "category":  "ship-life-and-interactions",
                              "unlockCondition":  null,
@@ -798,7 +817,7 @@
                                            }
                                        ],
                              "sourceUrl":  "https://steamcommunity.com/achievements/5527800",
-                             "verifiedDate":  "2026-11-25",
+                             "verifiedDate":  "2026-12-02",
                              "verificationStatus":  "official-metadata-only"
                          },
                          {
@@ -809,13 +828,13 @@
                              "icon":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/d442c38fd8b56cf424e1c5ba5d3f1e46e1ccf1a1.jpg",
                              "iconLocked":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/cad413d63361317eba0becb7e9f4b8dd4f895dc0.jpg",
                              "hidden":  false,
-                             "globalUnlockPercent":  45.7,
+                             "globalUnlockPercent":  49.8,
                              "archived":  false,
                              "category":  "ship-life-and-interactions",
                              "unlockCondition":  null,
                              "tips":  null,
                              "sourceUrl":  "https://steamcommunity.com/achievements/5527800",
-                             "verifiedDate":  "2026-11-25",
+                             "verifiedDate":  "2026-12-02",
                              "verificationStatus":  "official-metadata-only"
                          },
                          {
@@ -826,13 +845,13 @@
                              "icon":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/e64d32907f689b2ac82c0eff29ac57b98582336c.jpg",
                              "iconLocked":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/15b31c7547a203d93ff8be2e52fdfeb916884d30.jpg",
                              "hidden":  false,
-                             "globalUnlockPercent":  62.3,
+                             "globalUnlockPercent":  72.9,
                              "archived":  false,
                              "category":  "exploration-and-events",
                              "unlockCondition":  null,
                              "tips":  null,
                              "sourceUrl":  "https://steamcommunity.com/achievements/5527800",
-                             "verifiedDate":  "2026-11-25",
+                             "verifiedDate":  "2026-12-02",
                              "verificationStatus":  "official-metadata-only"
                          },
                          {
@@ -843,13 +862,13 @@
                              "icon":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/1aed8b0c3e91a30e55aa5c79b7239107fd3f611b.jpg",
                              "iconLocked":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/b6f4097337e571e7f4bca9cb3d9f9e535e7e274c.jpg",
                              "hidden":  false,
-                             "globalUnlockPercent":  74.4,
+                             "globalUnlockPercent":  82.2,
                              "archived":  false,
                              "category":  "exploration-and-events",
                              "unlockCondition":  null,
                              "tips":  null,
                              "sourceUrl":  "https://steamcommunity.com/achievements/5527800",
-                             "verifiedDate":  "2026-11-25",
+                             "verifiedDate":  "2026-12-02",
                              "verificationStatus":  "official-metadata-only"
                          },
                          {
@@ -860,13 +879,13 @@
                              "icon":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/d6a72741e71528ec27382d05de78863cf0dfe7d1.jpg",
                              "iconLocked":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/ab0152fb3207123174bc189f0beff0337d3dfc01.jpg",
                              "hidden":  false,
-                             "globalUnlockPercent":  65.1,
+                             "globalUnlockPercent":  75.4,
                              "archived":  false,
                              "category":  "progress-milestones",
                              "unlockCondition":  null,
                              "tips":  null,
                              "sourceUrl":  "https://steamcommunity.com/achievements/5527800",
-                             "verifiedDate":  "2026-11-25",
+                             "verifiedDate":  "2026-12-02",
                              "verificationStatus":  "official-metadata-only"
                          },
                          {
@@ -877,13 +896,13 @@
                              "icon":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/babe5e82257d3c49864d3d918b21d12fe313e1cd.jpg",
                              "iconLocked":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/0319001f1689acf2718c8178d347d125a20fa730.jpg",
                              "hidden":  false,
-                             "globalUnlockPercent":  52.4,
+                             "globalUnlockPercent":  66.6,
                              "archived":  false,
                              "category":  "progress-milestones",
                              "unlockCondition":  null,
                              "tips":  null,
                              "sourceUrl":  "https://steamcommunity.com/achievements/5527800",
-                             "verifiedDate":  "2026-11-25",
+                             "verifiedDate":  "2026-12-02",
                              "verificationStatus":  "official-metadata-only"
                          },
                          {
@@ -894,7 +913,7 @@
                              "icon":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/41bced7ba38130cca917b77a803edd1041e2a2a2.jpg",
                              "iconLocked":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/d568efd20fb527bfce355f8ae2c038f1691758cb.jpg",
                              "hidden":  false,
-                             "globalUnlockPercent":  78.9,
+                             "globalUnlockPercent":  83.4,
                              "archived":  false,
                              "category":  "progress-milestones",
                              "unlockCondition":  null,
@@ -910,7 +929,7 @@
                                            }
                                        ],
                              "sourceUrl":  "https://steamcommunity.com/achievements/5527800",
-                             "verifiedDate":  "2026-11-25",
+                             "verifiedDate":  "2026-12-02",
                              "verificationStatus":  "official-metadata-only"
                          },
                          {
@@ -921,7 +940,7 @@
                              "icon":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/2e89c547490be35f879084a99b929df181c10690.jpg",
                              "iconLocked":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/34443843cb13aeafb2375297b630927c7f655a2e.jpg",
                              "hidden":  false,
-                             "globalUnlockPercent":  44.2,
+                             "globalUnlockPercent":  49.8,
                              "archived":  false,
                              "category":  "progress-milestones",
                              "unlockCondition":  null,
@@ -937,7 +956,7 @@
                                            }
                                        ],
                              "sourceUrl":  "https://steamcommunity.com/achievements/5527800",
-                             "verifiedDate":  "2026-11-25",
+                             "verifiedDate":  "2026-12-02",
                              "verificationStatus":  "official-metadata-only"
                          },
                          {
@@ -948,13 +967,13 @@
                              "icon":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/9af09529ecf9054426064552ecb1d35ca59a6be7.jpg",
                              "iconLocked":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/0cdee6618d5b1cf2d71e369320caec81162531dd.jpg",
                              "hidden":  false,
-                             "globalUnlockPercent":  73.9,
+                             "globalUnlockPercent":  81.2,
                              "archived":  false,
                              "category":  "economy-and-orders",
                              "unlockCondition":  null,
                              "tips":  null,
                              "sourceUrl":  "https://steamcommunity.com/achievements/5527800",
-                             "verifiedDate":  "2026-11-25",
+                             "verifiedDate":  "2026-12-02",
                              "verificationStatus":  "official-metadata-only"
                          },
                          {
@@ -965,13 +984,13 @@
                              "icon":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/7b7b0ef8101b7ae33ecba993700dea83b414a796.jpg",
                              "iconLocked":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/4bac1ec8e2b6822f8b1b4f33ceca6a99d8bee539.jpg",
                              "hidden":  false,
-                             "globalUnlockPercent":  64.8,
+                             "globalUnlockPercent":  75.5,
                              "archived":  false,
                              "category":  "economy-and-orders",
                              "unlockCondition":  null,
                              "tips":  null,
                              "sourceUrl":  "https://steamcommunity.com/achievements/5527800",
-                             "verifiedDate":  "2026-11-25",
+                             "verifiedDate":  "2026-12-02",
                              "verificationStatus":  "official-metadata-only"
                          },
                          {
@@ -982,13 +1001,13 @@
                              "icon":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/cb472b621e8fe6ea572971ae7dfabe92d840d1f7.jpg",
                              "iconLocked":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/39c89b95a40ae38f363ddb6a08d23630c810718d.jpg",
                              "hidden":  false,
-                             "globalUnlockPercent":  50.5,
+                             "globalUnlockPercent":  62.3,
                              "archived":  false,
                              "category":  "progress-milestones",
                              "unlockCondition":  null,
                              "tips":  null,
                              "sourceUrl":  "https://steamcommunity.com/achievements/5527800",
-                             "verifiedDate":  "2026-11-25",
+                             "verifiedDate":  "2026-12-02",
                              "verificationStatus":  "official-metadata-only"
                          },
                          {
@@ -999,13 +1018,13 @@
                              "icon":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/474db7d9b194a442c7ca4cf35d00ead24e032281.jpg",
                              "iconLocked":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/b55425dd084d1fc280f6e146acf1a2e934ca897e.jpg",
                              "hidden":  false,
-                             "globalUnlockPercent":  87.6,
+                             "globalUnlockPercent":  90.1,
                              "archived":  false,
                              "category":  "exploration-and-events",
                              "unlockCondition":  null,
                              "tips":  null,
                              "sourceUrl":  "https://steamcommunity.com/achievements/5527800",
-                             "verifiedDate":  "2026-11-25",
+                             "verifiedDate":  "2026-12-02",
                              "verificationStatus":  "official-metadata-only"
                          },
                          {
@@ -1016,13 +1035,13 @@
                              "icon":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/6911c99fff9936f7f07aab16e4fc360f6249b873.jpg",
                              "iconLocked":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/30d82b50a22ff47bd92a605ec3d3caecd8f7c6ee.jpg",
                              "hidden":  false,
-                             "globalUnlockPercent":  86.4,
+                             "globalUnlockPercent":  89.9,
                              "archived":  false,
                              "category":  "economy-and-orders",
                              "unlockCondition":  null,
                              "tips":  null,
                              "sourceUrl":  "https://steamcommunity.com/achievements/5527800",
-                             "verifiedDate":  "2026-11-25",
+                             "verifiedDate":  "2026-12-02",
                              "verificationStatus":  "official-metadata-only"
                          },
                          {
@@ -1033,13 +1052,13 @@
                              "icon":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/a45309a3c0f873d14a2299a202708fd0780320a9.jpg",
                              "iconLocked":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/96c6e4151769566289450235faf41d368547b167.jpg",
                              "hidden":  false,
-                             "globalUnlockPercent":  93.3,
+                             "globalUnlockPercent":  93.7,
                              "archived":  false,
                              "category":  "equipment-and-ship-systems",
                              "unlockCondition":  null,
                              "tips":  null,
                              "sourceUrl":  "https://steamcommunity.com/achievements/5527800",
-                             "verifiedDate":  "2026-11-25",
+                             "verifiedDate":  "2026-12-02",
                              "verificationStatus":  "official-metadata-only"
                          },
                          {
@@ -1050,13 +1069,13 @@
                              "icon":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/ec3c70a18de4894add2289ee25296d7af63cca36.jpg",
                              "iconLocked":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/79ec14fcb79dd0df6078d3d752dc35f262437366.jpg",
                              "hidden":  false,
-                             "globalUnlockPercent":  92.3,
+                             "globalUnlockPercent":  93.2,
                              "archived":  false,
                              "category":  "equipment-and-ship-systems",
                              "unlockCondition":  null,
                              "tips":  null,
                              "sourceUrl":  "https://steamcommunity.com/achievements/5527800",
-                             "verifiedDate":  "2026-11-25",
+                             "verifiedDate":  "2026-12-02",
                              "verificationStatus":  "official-metadata-only"
                          },
                          {
@@ -1067,13 +1086,13 @@
                              "icon":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/7d36408b6801a346d86c1a28b0dd86c912c63de2.jpg",
                              "iconLocked":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/ef84857517c5b32a17be11416250e7b16193d29f.jpg",
                              "hidden":  false,
-                             "globalUnlockPercent":  84.0,
+                             "globalUnlockPercent":  87.5,
                              "archived":  false,
                              "category":  "equipment-and-ship-systems",
                              "unlockCondition":  null,
                              "tips":  null,
                              "sourceUrl":  "https://steamcommunity.com/achievements/5527800",
-                             "verifiedDate":  "2026-11-25",
+                             "verifiedDate":  "2026-12-02",
                              "verificationStatus":  "official-metadata-only"
                          },
                          {
@@ -1084,13 +1103,13 @@
                              "icon":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/f5993e4dae45e9e08043b849b8d14f8707855688.jpg",
                              "iconLocked":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/9808e4811f54721ab41bfb13a323bc60bc67197a.jpg",
                              "hidden":  false,
-                             "globalUnlockPercent":  77.6,
+                             "globalUnlockPercent":  83.1,
                              "archived":  false,
                              "category":  "equipment-and-ship-systems",
                              "unlockCondition":  null,
                              "tips":  null,
                              "sourceUrl":  "https://steamcommunity.com/achievements/5527800",
-                             "verifiedDate":  "2026-11-25",
+                             "verifiedDate":  "2026-12-02",
                              "verificationStatus":  "official-metadata-only"
                          },
                          {
@@ -1101,13 +1120,13 @@
                              "icon":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/716c426f943998dec88a5bd75cf384dfb8e4b585.jpg",
                              "iconLocked":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/5e4d3adfc2d2c29ead8022d6a7d141e57f8217d2.jpg",
                              "hidden":  false,
-                             "globalUnlockPercent":  64.2,
+                             "globalUnlockPercent":  72.9,
                              "archived":  false,
                              "category":  "equipment-and-ship-systems",
                              "unlockCondition":  null,
                              "tips":  null,
                              "sourceUrl":  "https://steamcommunity.com/achievements/5527800",
-                             "verifiedDate":  "2026-11-25",
+                             "verifiedDate":  "2026-12-02",
                              "verificationStatus":  "official-metadata-only"
                          },
                          {
@@ -1118,13 +1137,13 @@
                              "icon":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/5bf28eba1dede09eeb22e43ccddb23ed23c685ca.jpg",
                              "iconLocked":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/ecd3aecf635bfe844f30cfc461f773d2576e5b71.jpg",
                              "hidden":  false,
-                             "globalUnlockPercent":  59.5,
+                             "globalUnlockPercent":  66.9,
                              "archived":  false,
                              "category":  "equipment-and-ship-systems",
                              "unlockCondition":  null,
                              "tips":  null,
                              "sourceUrl":  "https://steamcommunity.com/achievements/5527800",
-                             "verifiedDate":  "2026-11-25",
+                             "verifiedDate":  "2026-12-02",
                              "verificationStatus":  "official-metadata-only"
                          },
                          {
@@ -1135,13 +1154,13 @@
                              "icon":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/1d501ea843ab8e17a742b7fec2b20e8d7763def9.jpg",
                              "iconLocked":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/06bb462cd76bba472806bfa9aaa6c1df7f30f1c7.jpg",
                              "hidden":  false,
-                             "globalUnlockPercent":  80.9,
+                             "globalUnlockPercent":  85.8,
                              "archived":  false,
                              "category":  "exploration-and-events",
                              "unlockCondition":  null,
                              "tips":  null,
                              "sourceUrl":  "https://steamcommunity.com/achievements/5527800",
-                             "verifiedDate":  "2026-11-25",
+                             "verifiedDate":  "2026-12-02",
                              "verificationStatus":  "official-metadata-only"
                          },
                          {
@@ -1152,13 +1171,13 @@
                              "icon":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/3d0a430205725c88fe65aabd75effaaa62b6db87.jpg",
                              "iconLocked":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/777e5712f3fa38ec92cf85a6653dd685e448ec8c.jpg",
                              "hidden":  false,
-                             "globalUnlockPercent":  97.5,
+                             "globalUnlockPercent":  98.2,
                              "archived":  false,
                              "category":  "progress-milestones",
                              "unlockCondition":  null,
                              "tips":  null,
                              "sourceUrl":  "https://steamcommunity.com/achievements/5527800",
-                             "verifiedDate":  "2026-11-25",
+                             "verifiedDate":  "2026-12-02",
                              "verificationStatus":  "official-metadata-only"
                          },
                          {
@@ -1169,7 +1188,7 @@
                              "icon":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/5d0125700bdc81862473b5d4895bfac2bc3b9a8c.jpg",
                              "iconLocked":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/f41a193b84288039c6fe1217a17fe5c8d71f512a.jpg",
                              "hidden":  false,
-                             "globalUnlockPercent":  10.8,
+                             "globalUnlockPercent":  16.8,
                              "archived":  false,
                              "category":  "ship-life-and-interactions",
                              "unlockCondition":  null,
@@ -1177,12 +1196,13 @@
                              "notes":  [
                                            {
                                                "kind":  "official",
-                                               "text":  "Before a shift, collect the emergency ampoule from the first-aid box in the hangar, to the left of the suit terminal. The developer confirmed that Second Wind requires your normal oxygen supply to run out; update 1.0.8 fixed premature first-aid consumption.",
+                                               "text":  "Before a shift, collect the emergency ampoule from the first-aid box in the hangar, to the left of the suit terminal. The developer confirmed that Second Wind requires your normal oxygen supply to run out; update 1.0.8 fixed premature first-aid consumption. Version 1.0.12 delays the low-air warning for larger tanks. This affects the warning, not a confirmed change to the achievement trigger.",
                                                "sourceUrls":  [
                                                                     { "label":  "Developer Second Wind response", "url":  "https://steamcommunity.com/app/5527800/discussions/0/572681713624444020/" },
-                                                                    { "label":  "Official Steam announcements", "url":  "https://steamcommunity.com/app/5527800/allnews/" }
+                                                                    { "label":  "Official Steam announcements", "url":  "https://steamcommunity.com/app/5527800/allnews/" },
+                                                                    { "label":  "Official Update 1.0.12 announcement", "url":  "https://steamcommunity.com/games/5527800/announcements/detail/698782503191710464" }
                                                                 ],
-                                               "verifiedDate":  "2026-11-30"
+                                               "verifiedDate":  "2026-12-02"
                                            },
                                            {
                                                "kind":  "community",
@@ -1194,7 +1214,7 @@
                                            }
                                        ],
                              "sourceUrl":  "https://steamcommunity.com/achievements/5527800",
-                             "verifiedDate":  "2026-11-25",
+                             "verifiedDate":  "2026-12-02",
                              "verificationStatus":  "official-metadata-only"
                          },
                          {
@@ -1205,13 +1225,13 @@
                              "icon":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/53ff35707f19a00b669a2fb8565095d0f048fe9f.jpg",
                              "iconLocked":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/9eb2ee362f32146f33ed49bad72b3d12ccb2e6e6.jpg",
                              "hidden":  false,
-                             "globalUnlockPercent":  50.2,
+                             "globalUnlockPercent":  54.3,
                              "archived":  false,
                              "category":  "ship-life-and-interactions",
                              "unlockCondition":  null,
                              "tips":  null,
                              "sourceUrl":  "https://steamcommunity.com/achievements/5527800",
-                             "verifiedDate":  "2026-11-25",
+                             "verifiedDate":  "2026-12-02",
                              "verificationStatus":  "official-metadata-only"
                          },
                          {
@@ -1222,7 +1242,7 @@
                              "icon":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/97193d4fd7288488b7600440bcf6d0a63ec7a17a.jpg",
                              "iconLocked":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/40755f1d5dd0add0f73752c47dfc5741c515481c.jpg",
                              "hidden":  false,
-                             "globalUnlockPercent":  20.6,
+                             "globalUnlockPercent":  25.8,
                              "archived":  false,
                              "category":  "ship-life-and-interactions",
                              "unlockCondition":  null,
@@ -1238,7 +1258,7 @@
                                            }
                                        ],
                              "sourceUrl":  "https://steamcommunity.com/achievements/5527800",
-                             "verifiedDate":  "2026-11-25",
+                             "verifiedDate":  "2026-12-02",
                              "verificationStatus":  "official-metadata-only"
                          },
                          {
@@ -1249,7 +1269,7 @@
                              "icon":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/8d75dce9e1c3e12bb11b97b61f6ab32197c558fa.jpg",
                              "iconLocked":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/b49f91ce814c5a6f974bad3db591516b34d0afce.jpg",
                              "hidden":  false,
-                             "globalUnlockPercent":  46.6,
+                             "globalUnlockPercent":  56.7,
                              "archived":  false,
                              "category":  "ship-life-and-interactions",
                              "unlockCondition":  null,
@@ -1274,7 +1294,7 @@
                                            }
                                        ],
                              "sourceUrl":  "https://steamcommunity.com/achievements/5527800",
-                             "verifiedDate":  "2026-11-25",
+                             "verifiedDate":  "2026-12-02",
                              "verificationStatus":  "official-metadata-only"
                          },
                          {
@@ -1285,13 +1305,13 @@
                              "icon":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/c363b02dabae97dd478e251768af5dc08f8cc2af.jpg",
                              "iconLocked":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/318c8b7552f99ce9eba4c138406f823c0779d5ba.jpg",
                              "hidden":  false,
-                             "globalUnlockPercent":  54.1,
+                             "globalUnlockPercent":  58.7,
                              "archived":  false,
                              "category":  "equipment-and-ship-systems",
                              "unlockCondition":  null,
                              "tips":  null,
                              "sourceUrl":  "https://steamcommunity.com/achievements/5527800",
-                             "verifiedDate":  "2026-11-25",
+                             "verifiedDate":  "2026-12-02",
                              "verificationStatus":  "official-metadata-only"
                          },
                          {
@@ -1302,13 +1322,13 @@
                              "icon":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/5138c60c012da0d601ed8f97d240174d365817da.jpg",
                              "iconLocked":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/0e75c0ceb47e74e61c3f693d2bdc512eba800f64.jpg",
                              "hidden":  false,
-                             "globalUnlockPercent":  34.9,
+                             "globalUnlockPercent":  38.8,
                              "archived":  false,
                              "category":  "ship-life-and-interactions",
                              "unlockCondition":  null,
                              "tips":  null,
                              "sourceUrl":  "https://steamcommunity.com/achievements/5527800",
-                             "verifiedDate":  "2026-11-25",
+                             "verifiedDate":  "2026-12-02",
                              "verificationStatus":  "official-metadata-only"
                          },
                          {
@@ -1319,13 +1339,13 @@
                              "icon":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/b5e95b11bce20dd529b68a8fb8f610a9ed93a216.jpg",
                              "iconLocked":  "https://shared.fastly.steamstatic.com/community_assets/images/apps/5527800/8a2252966a094ee3d00a1a9cacf4b7f85a184277.jpg",
                              "hidden":  true,
-                             "globalUnlockPercent":  8.7,
+                             "globalUnlockPercent":  12.3,
                              "archived":  false,
                              "category":  "endings-and-challenges",
                              "unlockCondition":  null,
                              "tips":  null,
                              "sourceUrl":  "https://steamcommunity.com/achievements/5527800",
-                             "verifiedDate":  "2026-11-25",
+                             "verifiedDate":  "2026-12-02",
                              "verificationStatus":  "official-metadata-only"
                          }
                      ]

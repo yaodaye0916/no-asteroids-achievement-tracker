@@ -38,7 +38,7 @@ export default function SecondWindPage() {
 
       <section>
         <h2>Why did I black out instead?</h2>
-        <p>An early bug could consume first-aid supplies prematurely. Update 1.0.8 addressed that issue. Update the game and collect a fresh ampoule immediately before the attempt instead of waiting another day aboard the ship. In multiplayer, avoid relying on a paused shift to drain oxygen: version 1.0.10 pauses oxygen consumption when everyone pauses.</p>
+        <p>An early bug could consume first-aid supplies prematurely. Update 1.0.8 addressed that issue. Update the game and collect a fresh ampoule immediately before the attempt instead of waiting another day aboard the ship. In multiplayer, avoid relying on a paused shift to drain oxygen: version 1.0.10 pauses oxygen consumption when everyone pauses. Version 1.0.12 delays the low-air warning for larger tanks. This affects the warning, not a confirmed change to the achievement trigger. The developer&apos;s earlier guidance requires depletion of the normal oxygen supply.</p>
       </section>
 
       <section>
@@ -56,9 +56,10 @@ export default function SecondWindPage() {
         <ul>
           <li><a href="https://steamcommunity.com/app/5527800/discussions/0/572681713624444020/" target="_blank" rel="noreferrer">Developer response confirming the ampoule location and oxygen trigger</a></li>
           <li><a href="https://www.destructoid.com/how-to-unlock-second-wind-in-no-asteroids/" target="_blank" rel="noreferrer">Gameplay guide reporting the 15-second reserve and return route</a></li>
-          <li><a href="https://steamcommunity.com/app/5527800/allnews/" target="_blank" rel="noreferrer">Official update history for versions 1.0.8–1.0.11</a></li>
+          <li><a href="https://steamcommunity.com/app/5527800/allnews/" target="_blank" rel="noreferrer">Official update history for versions 1.0.8–1.0.12</a></li>
+          <li><a href="https://steamcommunity.com/games/5527800/announcements/detail/698782503191710464" target="_blank" rel="noreferrer">Official Update 1.0.12 announcement</a></li>
         </ul>
-        <p>Checked November 30, 2026. Mode-specific eligibility and the precise unlock moment have not been independently tested by this site.</p>
+        <p>Checked December 2, 2026. Mode-specific eligibility and the precise unlock moment have not been independently tested by this site.</p>
       </section>
 
       <a className="guide-return" href="/#achievement-ACH_AMPOULE">Return to Second Wind in the tracker</a>

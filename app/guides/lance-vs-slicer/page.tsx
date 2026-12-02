@@ -27,7 +27,7 @@ export default function LanceVsSlicerPage() {
 
       <section>
         <h2>Price and range comparison</h2>
-        <p>The following figures were recorded from upgraded Workshop cards in gameplay published on November 26 and reported by a third-party guide. They are historical examples, not universal base statistics or measurements from version 1.0.11.</p>
+        <p>The following figures were recorded from upgraded Workshop cards in gameplay published on November 26 and reported by a third-party guide. They are historical examples, not universal base statistics or measurements from version 1.0.12.</p>
         <div className="guide-table-wrap">
           <table>
             <thead><tr><th>Observed stat</th><th>Lance</th><th>Slicer</th></tr></thead>
@@ -55,24 +55,25 @@ export default function LanceVsSlicerPage() {
       </section>
 
       <section>
-        <h2>Co-op and version 1.0.11</h2>
-        <p>Versions 1.0.7 and 1.0.9 improved responsiveness for guests using both tools. Version 1.0.11 allows crew bots to use them and adjusts Slicer audio. Earlier reports of poor co-op performance may not reflect the latest patch.</p>
+        <h2>Co-op and recent updates</h2>
+        <p>Versions 1.0.7 and 1.0.9 improved responsiveness for guests using both tools. Version 1.0.11 allows crew bots to use them and adjusts Slicer audio. In version 1.0.12, the Slicer can fire without a target in range. This change does not establish a new Full toolbox unlock requirement. Earlier reports of poor co-op performance may not reflect the latest patch.</p>
       </section>
 
       <section>
         <h2>Full toolbox achievement</h2>
-        <p>The official achievement asks players to buy every tool. Both late-game tools are relevant to the checklist. If the achievement remains locked after selling equipment, a community troubleshooting approach is to retain or repurchase the complete set. The exact simultaneous-ownership requirement has not been independently verified for version 1.0.11.</p>
+        <p>The official achievement asks players to buy every tool. Both late-game tools are relevant to the checklist. If the achievement remains locked after selling equipment, a community troubleshooting approach is to retain or repurchase the complete set. The exact simultaneous-ownership requirement has not been independently verified for version 1.0.12.</p>
       </section>
 
       <section className="guide-sources" aria-labelledby="tool-sources">
         <h2 id="tool-sources">Sources and verification</h2>
         <ul>
           <li><a href="https://steamcommunity.com/app/5527800/allnews/" target="_blank" rel="noreferrer">Official update history</a></li>
+          <li><a href="https://steamcommunity.com/games/5527800/announcements/detail/698782503191710464" target="_blank" rel="noreferrer">Official Update 1.0.12 announcement</a></li>
           <li><a href="https://store.steampowered.com/news/app/5527800/view/698782503191707978" target="_blank" rel="noreferrer">Official November 25 tool update</a></li>
           <li><a href="https://cixgaming.com/articles/no-asteroids-lance-or-slicer/" target="_blank" rel="noreferrer">Third-party gameplay report and observed Workshop-card figures</a></li>
           <li><a href="https://noasteroidsdata.com/weapons/slicer" target="_blank" rel="noreferrer">Older third-party Slicer reference, retained only for comparison</a></li>
         </ul>
-        <p>Checked November 30, 2026. The figures above are source-reported examples and were not measured independently by this site.</p>
+        <p>Checked December 2, 2026. The figures above are source-reported examples and were not measured independently by this site.</p>
       </section>
 
       <a className="guide-return" href="/#achievement-ACH_TOOLS">Return to Full toolbox in the tracker</a>
